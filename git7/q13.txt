@@ -1,0 +1,23 @@
+Ordered
+Elements in a list have a defined order, and this order will not change unless explicitly modified. You can access elements by their index.
+
+Mutable
+Lists can be changed after creation — you can add, remove, or modify elements.
+
+Allows Duplicate Elements
+Lists can contain multiple occurrences of the same value.
+
+Can Contain Mixed Data Types
+Elements in a list don’t need to be of the same type. You can have integers, strings, objects, etc., all in one list.
+
+Dynamic Size
+You can add or remove elements, so the size of a list can grow or shrink dynamically.
+
+Supports Nesting
+Lists can contain other lists (nested lists), enabling multi-dimensional structures.
+
+Indexing and Slicing
+You can access elements via positive or negative indexing and extract sublists using slicing.
+
+Iterable
+Lists can be looped over using for loops or comprehensions.

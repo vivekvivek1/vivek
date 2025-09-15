@@ -1,0 +1,40 @@
+| Operation              | Description & Example                                                                                                   |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `x in l1`              | Checks if `x` is present in `l1`. Returns `True` or `False`.                                                            |
+|                        | Example: `20 in l1` → `True`                                                                                            |
+| `x not in l2`          | Checks if `x` is **not** present in `l2`. Returns `True` or `False`.                                                    |
+|                        | Example: `90 not in l2` → `True`                                                                                        |
+| `l1 + l2`              | Concatenates two lists to create a **new list** containing items from both.                                             |
+|                        | Result: `[10, 20, 30, 40, 50, 60, 70, 80, 60]`                                                                          |
+| `l1 * 5`               | Repeats the list `l1` five times.                                                                                       |
+|                        | Result: `[10, 20, 30, 40, 50, 10, 20, 30, 40, 50, ...]` (repeated 5 times)                                              |
+| `l1[i]`                | Accesses the element at index `i` in `l1`.                                                                              |
+|                        | Example: `l1[2]` → `30`                                                                                                 |
+| `l1[i:j]`              | Slice from index `i` up to (but **not including**) `j`. Returns a list of elements.                                     |
+|                        | Example: `l1[0:2]` → `[10, 20]`                                                                                         |
+| `l1[i:j:k]`            | Slice from `i` to `j` taking every `k`th element.                                                                       |
+|                        | Example: `l1[0:4:2]` → `[10, 30]`                                                                                       |
+| `len(l1)`              | Returns the number of items in `l1`.                                                                                    |
+|                        | Example: `len(l1)` → `5`                                                                                                |
+| `l2.count(60)`         | Returns how many times `60` appears in `l2`.                                                                            |
+|                        | Example: `l2.count(60)` → `2`                                                                                           |
+| `l1.index(30)`         | Returns the index of the **first occurrence** of `30` in `l1`.                                                          |
+|                        | Example: `l1.index(30)` → `2`                                                                                           |
+| `l1.index(30, 2, 5)`   | Returns the index of the first occurrence of `30` in `l1` **between indices 2 and 5** (start inclusive, end exclusive). |
+|                        | Example: `l1.index(30, 2, 5)` → `2`                                                                                     |
+| `min(l1)`              | Returns the minimum value from `l1`.                                                                                    |
+|                        | Example: `min(l1)` → `10`                                                                                               |
+| `max(l1)`              | Returns the maximum value from `l1`.                                                                                    |
+|                        | Example: `max(l1)` → `50`                                                                                               |
+| `l1.append(100)`       | Adds the element `100` to the **end** of `l1`.                                                                          |
+|                        | After operation: `l1` → `[10, 20, 30, 40, 50, 100]`                                                                     |
+| `l1.append([2, 5, 7])` | Appends the **entire list** `[2, 5, 7]` as a **single nested element** at the end of `l1`.                              |
+|                        | After operation: `l1` → `[10, 20, 30, 40, 50, [2, 5, 7]]`                                                               |
+| `l1[2] = 40`           | Changes the element at index `2` of `l1` to `40`.                                                                       |
+|                        | After operation: if `l1 = [10, 20, 30, 40, 50]`, then becomes `[10, 20, 40, 40, 50]`                                    |
+| `l1.remove(40)`        | Removes the **first occurrence** of `40` from `l1`. Raises error if `40` not found.                                     |
+|                        | Example: if `l1 = [10, 20, 40, 40, 50]`, after removal becomes `[10, 20, 40, 50]`                                       |
+| `l1.pop(2)`            | Removes and returns the item at index `2`. If no index given, removes and returns last item.                            |
+|                        | Example: `l1.pop(2)` removes the element at index 2.                                                                    |
+| `l1.clear()`           | Removes **all items** from the list. After this, `l1` becomes `[]`.                                                     |
+| `l3 = l1.copy()`       | Creates a **shallow copy** of `l1` and assigns it to `l3`.                                                              |

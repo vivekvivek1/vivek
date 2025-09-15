@@ -1,0 +1,13 @@
+What is the List datatype in Python?
+
+A list in Python is a built-in collection datatype that:
+
+Stores multiple items in a single variable.
+
+The items are ordered, meaning the position of each element is fixed.
+
+The items are mutable, so you can change, add, or remove elements after the list is created.
+
+It can hold elements of different data types — like integers, strings, floats, other lists, and more.
+
+Lists are defined using square brackets [] with elements separated by commas.

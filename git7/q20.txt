@@ -1,0 +1,7 @@
+| Method     | Adds...                              | Where?            |
+| ---------- | ------------------------------------ | ----------------- |
+| `append()` | Single element                       | End of the list   |
+| `extend()` | Multiple elements (iterable)         | End of the list   |
+| `insert()` | Single element                       | Specific index    |
+| `+`        | Multiple elements (creates new list) | New combined list |
+| `+=`       | Multiple elements (in place)         | End of the list   |
